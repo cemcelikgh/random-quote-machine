@@ -1,8 +1,8 @@
-import './App.css';
 import { useState } from 'react';
 import colors from './data/colors';
 import Quote from './components/Quote';
 import Buttons from './components/Buttons';
+import './App.css';
 
 function App() {
 
@@ -29,7 +29,7 @@ function App() {
 
   return (
     <div
-      className='frame'
+      className='viewport'
       style={{backgroundColor:colors[tci[tci.length - 1]]}}
     >
       <div id='quote-box'>
